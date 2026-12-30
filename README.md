@@ -51,6 +51,8 @@ for small size and fast startup.
 
 Uses `aws sso login` when needed, then runs the given command.
 
+The login check is skipped for `aws sso` and `aws configure` commands, so `aws sso login` only logs in once.
+
 Examples:
  * `aws-sso-run ./start-my-service`
  * `aws-sso-run aws sts get-caller-identity`
